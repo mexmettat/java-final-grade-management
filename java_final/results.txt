@@ -1,0 +1,7 @@
+DEPARTMENT: Computer Engineering
+WEB: www.duzce.edu.tr
+-------------------------------------------
+FINAL STUDENT RANKING:
+1. Erdenay Cubukcu - GPA: 3,30
+2. Mehmet TAT - GPA: 3,23
+3. Zeynep Nevra Kurt - GPA: 2,91
