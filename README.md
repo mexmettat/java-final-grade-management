@@ -28,7 +28,7 @@ A robust Java-based Command Line Interface (CLI) application developed as a term
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/yourusername/repository-name.git](https://github.com/yourusername/repository-name.git)
+    git clone [https://github.com/mexmettat/java-final-grade-management.git](https://github.com/mexmettat/java-final-grade-management.git)
     ```
 2.  **Compile the Project:**
     ```bash
